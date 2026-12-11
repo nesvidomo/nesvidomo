@@ -1,60 +1,3 @@
-
-<<p align="center">
-
-<img align="right" width="220" src="СЮДИ_ВСТАВ_ЛИШЕ_ПОСИЛАННЯ_НА_ФОТО">
-
-<!-- mostly afk -->
-<img width="110" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=mostly%20afk">
-
-<!-- I'm usually willing to respond to messages -->
-<img width="230" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=45&fontColor=DCE5E8&text=I%27m%20usually%20willing%20to%20respond%20to%20messages">
-
-<br><br><br>
-
-<!-- w2i only -->
-<img width="220" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=60&fontColor=BFD9E8&text=w2i%20only">
-
-<br><br><br>
-
-<!-- c + h is -->
-<img width="110" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=c%20%2B%20h%20is">
-
-<!-- strictly by permission only -->
-<img width="230" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=55&fontColor=DCE5E8&text=strictly%20by%20permission%20only">
-
-<br><br><br>
-
-<!-- i block freely if i don't like you. -->
-<img width="290" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=50&fontColor=BFD9E8&text=i%20block%20freely%20if%20i%20don%27t%20like%20you.">
-
-</p>
-
-<br clear="all">
-
-<br>
-
-<div align="center">
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31xjud6cycdvot5czgfkojof6xk4&cover_image=true&theme=novatorem&background_color=0D1117&bar_color_cover=true&border_radius=12)](https://github.com/kittinan/spotify-github-profile)
-
-</div>
-
-<br>
-
-<div align="center">
-  
-[ata](https://stockholmski.atabook.org/)
-&nbsp;
-<img src="https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv" width="40" align="center">
-&nbsp;
-[straw](https://afterdarklie.straw.page/)
-
-
-
-
-
-
-
 <table align="center" width="100%">
 <tr>
 
@@ -136,3 +79,68 @@
 <img src="https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv" width="40" align="center">
 &nbsp;
 [straw](https://afterdarklie.straw.page/)
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ФОТО АБО ГІФКА ПРАВОРУЧ -->
+
+<div align="center">
+<img width="1280" height="928" alt="5251230520690024684" src="https://github.com/user-attachments/assets/319a3842-5712-4369-8967-fecb9b63ad29" />
+
+
+<!-- mostly afk -->
+<img width="110" alt="mostly afk" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=mostly%20afk">
+
+<!-- I'm usually willing to respond to messages -->
+<img width="230" alt="I'm usually willing to respond to messages" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=45&fontColor=DCE5E8&text=I%27m%20usually%20willing%20to%20respond%20to%20messages">
+
+<br><br><br>
+
+<!-- w2i only -->
+<img width="220" alt="w2i only" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=60&fontColor=BFD9E8&text=w2i%20only">
+
+<br><br><br>
+
+<!-- c + h is -->
+<img width="110" alt="c + h is" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=c%20%2B%20h%20is">
+
+<!-- strictly by permission only -->
+<img width="230" alt="strictly by permission only" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=55&fontColor=DCE5E8&text=strictly%20by%20permission%20only">
+
+<br><br><br>
+
+<!-- i block freely if i don't like you. -->
+<img width="290" alt="i block freely if i don't like you." src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=50&fontColor=BFD9E8&text=i%20block%20freely%20if%20i%20don%27t%20like%20you.">
+</div>
+
+<br clear="all">
+<br>
+
+<!-- МУЗИКА SPOTIFY -->
+
+<div align="center">
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31xjud6cycdvot5czgfkojof6xk4&cover_image=true&theme=novatorem&background_color=0D1117&bar_color_cover=true&border_radius=12)](https://github.com/kittinan/spotify-github-profile)
+
+</div>
+
+<br>
+
+<!-- ПОСИЛАННЯ НА СТОРІНКИ -->
+
+<p align="center">
+[ata](https://stockholmski.atabook.org/)
+&nbsp;
+<img src="https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv" width="40" align="center">
+&nbsp;
+[straw](https://afterdarklie.straw.page/)
+
