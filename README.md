@@ -16,7 +16,7 @@
       <img src="./text.svg" width="430">
     </td>
     <td width="40%" align="center">
-      <img src="./character.jpg" width="240">
+      <img src=".[/character.jpg](https://64.media.tumblr.com/c372aab52ac3b6d266a0cf1457b708c4/f50b721b9e6622b7-e7/s400x600/48b6b2af18ae0efec9cfdb45e4503eeffbdfe7b9.pnj)" width="240">
     </td>
   </tr>
 </table>
