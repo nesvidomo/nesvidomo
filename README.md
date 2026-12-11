@@ -94,9 +94,8 @@
 <!-- ФОТО АБО ГІФКА ПРАВОРУЧ -->
 
 <div align="center">
-<img width="735" height="748" alt="Devin (render) _ roblox" src="https://github.com/user-attachments/assets/c13b8cf3-f94d-4ac1-a0bd-20ea96f5e135" />
 
-
+  <img align="right" width="220" src="https://github.com/user-attachments/assets/c13b8cf3-f94d-4ac1-a0bd-20ea96f5e135">
 
 <!-- mostly afk -->
 <img width="110" alt="mostly afk" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=mostly%20afk">
