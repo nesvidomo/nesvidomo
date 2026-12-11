@@ -50,6 +50,82 @@
 
 <p align="center">
   <a href="СЮДИ_ПОСИЛАННЯ_НА_ATA">ata</a>
-  &nbsp; ⋆ . ⋆ &nbsp;
+  &nbsp;  .  &nbsp;
   <a href="СЮДИ_ПОСИЛАННЯ_НА_STRAWPAGE">strawpage</a>
+</p>
+
+
+
+
+
+
+
+
+
+
+<!-- ТЕКСТ ЛІВОРУЧ -->
+
+<table align="center">
+<tr>
+<td width="65%" align="center">
+
+<!-- Перший напис -->
+<img width="300" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=36&fontColor=B4C9CE&text=mostly afk">
+
+<!-- Другий напис -->
+<img width="300" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=32&fontColor=DCE5E8&text=I'm usually willing to respond to messages">
+
+<br><br>
+
+<!-- Третій напис -->
+<img width="300" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=36&fontColor=B8BD79&text=w2i only">
+
+<br><br>
+
+<!-- Четвертий напис -->
+<img width="300" src="https://capsule-render.vercel.app/api?type=transparent&height=60&fontSize=36&fontColor=B4C9CE&text=c %2B h is">
+
+<img width="300" src="https://capsule-render.vercel.app/api?type=transparent&height=60&fontSize=36&fontColor=B4C9CE&text=strictly by permission only">
+
+<br><br>
+
+<!-- Останній напис -->
+<img width="300" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=34&fontColor=B8BD79&text=i block freely if i don't like you.">
+
+</td>
+
+<img width="736" height="1144" alt="5251230520690024641" src="https://github.com/user-attachments/assets/0a9acb44-a34b-4476-916f-b2b3b1ff59d7" />
+
+
+<td width="35%" align="center">
+
+<img src="СЮДИ ВСТАВ ПОСИЛАННЯ НА ФОТО АБО ГІФКУ" width="220">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- МУЗИКА -->
+
+<p align="center">
+<img width="230" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=38&fontColor=7595A3&text=NOW PLAYING ...">
+</p>
+
+<div align="center">
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31xjud6cycdvot5czgfkojof6xk4&cover_image=true&theme=novatorem&background_color=0D1117&bar_color_cover=true&border_radius=12)](https://github.com/kittinan/spotify-github-profile)
+
+
+</div>
+
+<br>
+
+<!-- ПОСИЛАННЯ -->
+
+<p align="center">
+<a href="СЮДИ ПОСИЛАННЯ НА ATA">ata</a>
+&nbsp; · &nbsp;
+<a href="СЮДИ ПОСИЛАННЯ НА STRAWPAGE">strawpage</a>
 </p>
