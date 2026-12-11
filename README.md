@@ -50,6 +50,6 @@
   
 [ata](https://stockholmski.atabook.org/)
 &nbsp;
-<img src="https://64.media.tumblr.com/178a8f9d03724700d2fbf33e43abdf8b/18d5ca29fb4ff7df-b5/s250x400/571c11c133a635b2c9c81e7529850e61ec670f8d.gifv" width="100" align="center">
+<img src="(https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv)" width="20" align="center">
 &nbsp;
 [straw](https://afterdarklie.straw.page/)
