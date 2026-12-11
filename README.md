@@ -47,7 +47,7 @@
 <br>
 
 <p align="center">
-<a href="СЮДИ ПОСИЛАННЯ НА ATA">ata</a>
+<a href="(https://stockholmski.atabook.org/)">ata</a>
 &nbsp; · &nbsp;
 <a href="СЮДИ ПОСИЛАННЯ НА STRAWPAGE">strawpage</a>
 </p>
