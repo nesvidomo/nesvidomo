@@ -59,5 +59,5 @@
 &nbsp;
 <img src="https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv" width="40" align="center">
 &nbsp;
-[𝗋𝖾𝗇𝗍𝗋𝗒](https://rentry.co/snaz2isr)
+[𝗋𝖾𝗇𝗍𝗋𝗒](https://rentry.co/ddeonya)
 </div>
