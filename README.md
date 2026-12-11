@@ -1,20 +1,14 @@
+
+
+<!-- Верхня панель -->
+
 <p align="center">
   <img src="./header.svg" width="95%">
 </p>
 
-<p align="center">
-  <a href="#about-me">
-    <img src="https://img.shields.io/badge/ABOUT_ME-35434A?style=for-the-badge">
-  </a>
-  <a href="#interests">
-    <img src="https://img.shields.io/badge/INTERESTS-7595A3?style=for-the-badge">
-  </a>
-  <a href="#byi">
-    <img src="https://img.shields.io/badge/BYI-35434A?style=for-the-badge">
-  </a>
-</p>
-
 <br>
+
+<!-- Текст ліворуч, персонаж праворуч -->
 
 <table align="center">
   <tr>
@@ -27,22 +21,32 @@
   </tr>
 </table>
 
+<!-- Декоративний розділювач -->
+
 <p align="center">
   <img src="./divider.svg" width="65%">
 </p>
+
+<!-- Напис над Spotify -->
 
 <p align="center">
   <img src="./music.svg" width="300">
 </p>
 
+<div align="center">
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31xjud6cycdvot5czgfkojof6xk4&cover_image=true&theme=novatorem&background_color=0D1117&bar_color_cover=true&border_radius=12)](https://github.com/kittinan/spotify-github-profile)
+
+</div>
 
 <br>
 
+<!-- Посилання на інші сторінки -->
+
 <p align="center">
-  <a href="YOUR_ATA_LINK">ata</a>
+  <a href="СЮДИ_ПОСИЛАННЯ_НА_ATA">ata</a>
   &nbsp; ⋆ ❄ ⋆ &nbsp;
-  <a href="YOUR_STRAWPAGE_LINK">strawpage</a>
+  <a href="СЮДИ_ПОСИЛАННЯ_НА_STRAWPAGE">strawpage</a>
 </p>
 
 
