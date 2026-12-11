@@ -51,7 +51,8 @@
 
 </div>
 
-<br>
+<br clear="all">
+
 <p align="center">
 
 [𝖺𝗍𝖺](https://stockholmski.atabook.org/)
