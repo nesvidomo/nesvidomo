@@ -94,11 +94,12 @@
 
 </td>
 
-![ya](https://64.media.tumblr.com/c372aab52ac3b6d266a0cf1457b708c4/f50b721b9e6622b7-e7/s400x600/48b6b2af18ae0efec9cfdb45e4503eeffbdfe7b9.pnj)
+</td>
 
 <td width="35%" align="center">
 
-<img src="СЮДИ ВСТАВ ПОСИЛАННЯ НА ФОТО АБО ГІФКУ" width="220">
+<img src="<img width="600" height="800" alt="5251230520690024648" src="https://github.com/user-attachments/assets/40b607b2-0127-40ff-b543-3d6431652f32" />
+ " width="220" alt="Devin">
 
 </td>
 </tr>
