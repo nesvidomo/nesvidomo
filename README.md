@@ -99,7 +99,6 @@
 <td width="35%" align="center">
 
 <img src="<img width="600" height="800" alt="5251230520690024648" src="https://github.com/user-attachments/assets/40b607b2-0127-40ff-b543-3d6431652f32" />
- " width="220" alt="Devin">
 
 </td>
 </tr>
