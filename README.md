@@ -49,16 +49,7 @@
 <!-- Посилання на твої сторінки -->
 
 <p align="center">
-<a href="СЮДИ_ПОСИЛАННЯ_НА_ATA">ata</a>
-&nbsp; · &nbsp;
-<a href="СЮДИ_ПОСИЛАННЯ_НА_STRAWPAGE">strawpage</a>
-</p>
-
-
-<!-- Посилання на твої сторінки -->
-
-<p align="center">
   <a href="СЮДИ_ПОСИЛАННЯ_НА_ATA">ata</a>
-  &nbsp; ⋆ ❄ ⋆ &nbsp;
+  &nbsp; ⋆ . ⋆ &nbsp;
   <a href="СЮДИ_ПОСИЛАННЯ_НА_STRAWPAGE">strawpage</a>
 </p>
