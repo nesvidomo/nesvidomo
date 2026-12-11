@@ -13,7 +13,7 @@
 <br><br>
 
 <!-- w2i only -->
-<img width="300" alt="w2i only" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=36&fontColor=B8BD79&fontFamily=Georgia&text=w2i%20only">
+<img width="300" alt="w2i only" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=36&fontColor=BFD9E8&fontFamily=Georgia&text=w2i%20only">
 
 <br><br>
 
