@@ -1,10 +1,4 @@
 
-
-<table align="center">
-
-<img width="1280" height="928" alt="5251230520690024684" src="https://github.com/user-attachments/assets/ffe074c0-5b4e-4e9f-9958-f2d547a3e0d0" />
-
-
 <table align="center">
 <tr>
 <td width="65%" align="center">
