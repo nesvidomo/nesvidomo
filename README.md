@@ -1,41 +1,37 @@
+
 <!-- ФОТО АБО ГІФКА ПРАВОРУЧ -->
 
 <img align="right" width="220" src="СЮДИ_ПОСИЛАННЯ_НА_ФОТО">
 
-<!-- ТЕКСТ ЛІВОРУЧ -->
+<!-- КОЛЬОРОВИЙ ТЕКСТ ЛІВОРУЧ -->
 
-<div align="center">
+<p align="center">
 
 <!-- mostly afk -->
-<img width="150" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=mostly%20afk">
-
+<img width="160" src="https://capsule-render.vercel.app/api?type=transparent&height=90&fontSize=65&fontColor=DCE5E8&text=mostly%20afk">
 <!-- I'm usually willing to respond to messages -->
-<img width="290" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=45&fontColor=DCE5E8&text=I%27m%20usually%20willing%20to%20respond%20to%20messages">
+<img width="280" src="https://capsule-render.vercel.app/api?type=transparent&height=90&fontSize=48&fontColor=DCE5E8&text=I%27m%20usually%20willing%20to%20respond%20to%20messages">
 
 <br><br><br>
 
 <!-- w2i only -->
-<img width="250" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=60&fontColor=BFD9E8&text=w2i%20only">
+<img width="280" src="https://capsule-render.vercel.app/api?type=transparent&height=90&fontSize=60&fontColor=BFD9E8&text=w2i%20only">
 
 <br><br><br>
 
 <!-- c + h is -->
-<img width="150" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=65&fontColor=DCE5E8&text=c%20%2B%20h%20is">
-
+<img width="160" src="https://capsule-render.vercel.app/api?type=transparent&height=90&fontSize=65&fontColor=DCE5E8&text=c%20%2B%20h%20is">
 <!-- strictly by permission only -->
-<img width="290" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=55&fontColor=DCE5E8&text=strictly%20by%20permission%20only">
+<img width="280" src="https://capsule-render.vercel.app/api?type=transparent&height=90&fontSize=48&fontColor=DCE5E8&text=strictly%20by%20permission%20only">
 
 <br><br><br>
 
-<!-- i block freely if i don't like you -->
-<img width="350" src="https://capsule-render.vercel.app/api?type=transparent&height=65&fontSize=50&fontColor=BFD9E8&text=i%20block%20freely%20if%20i%20don%27t%20like%20you.">
+<!-- i block freely if i don't like you. -->
+<img width="350" src="https://capsule-render.vercel.app/api?type=transparent&height=90&fontSize=50&fontColor=BFD9E8&text=i%20block%20freely%20if%20i%20don%27t%20like%20you.">
 
-</div>
+</p>
 
-
-<br clear="right">
-
-<td width="35%" align="center">
+<br clear="all">
 
 <img width="735" height="748" alt="Devin (render) _ roblox" src="https://github.com/user-attachments/assets/f59d7b96-760f-42f9-b7aa-d6e10568ab4b" />
 
