@@ -94,7 +94,8 @@
 <!-- ФОТО АБО ГІФКА ПРАВОРУЧ -->
 
 <div align="center">
-<img width="1280" height="928" alt="5251230520690024684" src="https://github.com/user-attachments/assets/319a3842-5712-4369-8967-fecb9b63ad29" />
+<img width="735" height="748" alt="Devin (render) _ roblox" src="https://github.com/user-attachments/assets/c13b8cf3-f94d-4ac1-a0bd-20ea96f5e135" />
+
 
 
 <!-- mostly afk -->
