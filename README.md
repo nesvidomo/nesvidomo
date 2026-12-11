@@ -30,7 +30,7 @@
 
 <td width="35%" align="center">
 
-![Devin](https://ru.pinterest.com/pin/870039221775602250/)
+<img width="735" height="748" alt="Devin (render) _ roblox" src="https://github.com/user-attachments/assets/f59d7b96-760f-42f9-b7aa-d6e10568ab4b" />
 
 </td>
 </tr>
