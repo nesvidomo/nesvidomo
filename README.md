@@ -11,11 +11,6 @@
 
 
 
-
-<p align="center">
-  <img src="./header.svg" width="95%">
-</p>
-
 <p align="center">
   <a href="#about-me">
     <img src="https://img.shields.io/badge/ABOUT_ME-35434A?style=for-the-badge">
