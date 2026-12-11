@@ -94,8 +94,7 @@
 
 </td>
 
-<img width="600" height="800" alt="5251230520690024648" src="https://github.com/user-attachments/assets/57050b01-db03-473c-925b-96699cbf11f8" />
-
+![ya](https://64.media.tumblr.com/c372aab52ac3b6d266a0cf1457b708c4/f50b721b9e6622b7-e7/s400x600/48b6b2af18ae0efec9cfdb45e4503eeffbdfe7b9.pnj)
 
 <td width="35%" align="center">
 
