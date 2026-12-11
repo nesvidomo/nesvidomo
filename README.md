@@ -30,7 +30,7 @@
 
 <td width="35%" align="center">
 
-<img src="[https://github.com/user-attachments/assets/72dcfa7c-25a5-496a-a899-47d8a0abb1c0](https://ru.pinterest.com/pin/870039221775602250/)" width="220" alt="Devin">
+<img src="https://github.com/user-attachments/assets/72dcfa7c-25a5-496a-a899-47d8a0abb1c0](https://ru.pinterest.com/pin/870039221775602250/" width="220" alt="Devin">
 
 </td>
 </tr>
