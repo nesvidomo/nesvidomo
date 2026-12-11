@@ -55,6 +55,6 @@
 
 [𝖺𝗍𝖺](https://stockholmski.atabook.org/)
 &nbsp;
-<img src="https://64.media.tumblr.com/204cfeb8f36b1dd06763d6810e01946b/0ff21daacf0346e3-32/s75x75_c1/c15d4967e1400e05a3feaf2363c9cb9f02ddb084.gifv" width="20" align="center">
+<img src="https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv" width="40" align="center">
 &nbsp;
 [𝗆𝗒 𝖺𝗋𝗍](https://stockholmski.straw.page/)
