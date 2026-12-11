@@ -94,7 +94,7 @@
 
 </td>
 
-<img width="736" height="1144" alt="5251230520690024641 (1)" src="https://github.com/user-attachments/assets/10b0d7b9-1c28-48df-9632-61beab10f9e9" />
+<img width="600" height="800" alt="5251230520690024648" src="https://github.com/user-attachments/assets/57050b01-db03-473c-925b-96699cbf11f8" />
 
 
 <td width="35%" align="center">
