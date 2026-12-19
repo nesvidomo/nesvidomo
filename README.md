@@ -12,7 +12,7 @@
 
 [𝖺𝗍𝖺](https://stockholmski.atabook.org/)
 &nbsp;
-<img src="https://64.media.tumblr.com/6142b0a7c48f9e4f9c56e22e4a1f4936/2118aca776db4168-7a/s250x400/be1f9a219ce29d69da24ab4596b83c3d0c2c4dc7.gifv" width="40" align="center">
+<img src="https://64.media.tumblr.com/775719bec0e1c880988079d1ebef2e71/c7dd88650c772440-7b/s75x75_c1/f1c329b295b0ccb58414d265320f74f42522f049.gifv" width="40" align="center">
 &nbsp;
 [𝗋𝖾𝗇𝗍𝗋𝗒](https://rentry.co/ddeonya)
 </div>
